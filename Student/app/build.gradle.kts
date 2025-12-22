@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.student"
+    namespace = "com.example.studentmanagement"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.student"
+        applicationId = "com.example.studentmanagement"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
